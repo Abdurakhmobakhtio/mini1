@@ -1,0 +1,191 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+nav{
+    display: flex;
+    gap: 50px;
+    text-decoration: none;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    color: gray;
+}
+
+.card:hover{
+    background-color: rgba(90, 152, 242, 1);
+}
+
+.qq{
+     display: flex;
+      flex-wrap: wrap;
+}
+.qwe{
+    display: flex;
+    margin-top: 178px;
+    justify-content: space-around;
+   
+}
+
+.box{
+    width: 440px;
+}
+
+h1{
+    font-weight: 700;
+    font-size: 45px;
+}
+
+button{
+    color: white;
+    background-color: rgba(69, 143, 246, 1);
+    border-radius: 55px;
+    height: 49px;
+    width: 197px;
+}
+
+.rr{
+    width: 952px;
+    height: 60px;
+    color: rgba(125, 121, 135, 1);
+    margin: auto;
+}
+
+.ww{
+    font-weight: 700;
+    font-size: 35px;
+    text-align: center;
+}
+
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    
+}
+
+.card {
+    color: white;
+    background-color: rgba(231, 231, 231, 1);
+    width: 480px;
+    height: 450px;
+    border-radius: 20px;
+    justify-content: space-around;
+    
+}
+
+.tt{
+    width: 952px;
+    height: 60px;
+    margin: auto;
+}
+
+
+.jo{
+    width: 280px;
+    height: 88px;
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+}
+
+
+
+
+
+button:active{
+    background-color: blanchedalmond;
+}
+
+.ab{
+    background-color: white;
+    color: rgba(69, 143, 246, 1);
+    border: 1px solid rgba(69, 143, 246, 1);
+    margin-left: 850px;
+    margin-top: 50px;
+}
+
+.rr{
+     width: 434px;
+    height: 121px;
+}
+
+.dafman{
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.rad{
+    background-color: white;
+    color: rgba(69, 143, 246, 1);
+    border: 1px solid rgba(69, 143, 246, 1);
+}
+
+h2{
+    width: 251px;
+    height: 64px;
+    
+}
+
+.img{
+    width: 380px;
+    height: 504px;
+    
+   
+    
+}
+
+.y1{
+    width: 100%;
+}
+
+
+.uui{
+    width: 14px;
+    height: 9px;
+    margin-left: 60px;
+}
+
+.oop{
+    color: rgba(64, 137, 237, 1);
+    margin-right: -50px;
+}
+
+
+.kk{
+    display: flex;
+    justify-content: space-around;
+}
+
+.pl{
+    background-color: white;
+    color: rgba(69, 143, 246, 1);
+    border: 1px solid rgba(69, 143, 246, 1);
+    margin-left: 850px;
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(103, 195, 243, 1);
+    align-items: center;
+    color: white;
+    height: 432px;
+    margin-top: 500px
+}
+
+.go{
+    width: 386px;
+    height: 84px;
+}
